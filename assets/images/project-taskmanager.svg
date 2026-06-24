@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" width="400" height="250" role="img" aria-label="Aperçu Task Manager API">
+    <defs>
+        <linearGradient id="tm-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#0f1521"/>
+            <stop offset="100%" stop-color="#1c2333"/>
+        </linearGradient>
+        <linearGradient id="tm-accent" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#1e6cf2"/>
+            <stop offset="100%" stop-color="#00b4d8"/>
+        </linearGradient>
+    </defs>
+
+    <rect width="400" height="250" fill="url(#tm-bg)"/>
+
+    <!-- Code editor frame -->
+    <rect x="15" y="15" width="370" height="220" rx="8" fill="#1c2333"/>
+
+    <!-- Editor top -->
+    <rect x="15" y="15" width="370" height="25" rx="8" fill="#0f1521"/>
+    <rect x="15" y="32" width="370" height="8" fill="#0f1521"/>
+    <circle cx="28" cy="27" r="3.5" fill="#ff5f57"/>
+    <circle cx="40" cy="27" r="3.5" fill="#ffbd2e"/>
+    <circle cx="52" cy="27" r="3.5" fill="#28c840"/>
+    <rect x="65" y="22" width="60" height="10" rx="3" fill="#1e6cf2" opacity="0.3"/>
+
+    <!-- File tabs -->
+    <rect x="15" y="40" width="100" height="22" fill="#1c2333"/>
+    <rect x="22" y="48" width="50" height="6" rx="2" fill="#94a0b3"/>
+    <circle cx="86" cy="51" r="3" fill="#1e6cf2"/>
+
+    <!-- Line numbers + code -->
+    <text x="25" y="80" font-family="monospace" font-size="9" fill="#4a576b">01</text>
+    <text x="25" y="95" font-family="monospace" font-size="9" fill="#4a576b">02</text>
+    <text x="25" y="110" font-family="monospace" font-size="9" fill="#4a576b">03</text>
+    <text x="25" y="125" font-family="monospace" font-size="9" fill="#4a576b">04</text>
+    <text x="25" y="140" font-family="monospace" font-size="9" fill="#4a576b">05</text>
+    <text x="25" y="155" font-family="monospace" font-size="9" fill="#4a576b">06</text>
+    <text x="25" y="170" font-family="monospace" font-size="9" fill="#4a576b">07</text>
+    <text x="25" y="185" font-family="monospace" font-size="9" fill="#4a576b">08</text>
+    <text x="25" y="200" font-family="monospace" font-size="9" fill="#4a576b">09</text>
+    <text x="25" y="215" font-family="monospace" font-size="9" fill="#4a576b">10</text>
+
+    <!-- Code lines (colored) -->
+    <rect x="45" y="76" width="20" height="6" rx="1" fill="#ff79c6"/>
+    <rect x="68" y="76" width="40" height="6" rx="1" fill="#8be9fd"/>
+    <rect x="111" y="76" width="15" height="6" rx="1" fill="#50fa7b"/>
+
+    <rect x="60" y="91" width="25" height="6" rx="1" fill="#ffb86c"/>
+    <rect x="88" y="91" width="35" height="6" rx="1" fill="#f8f8f2"/>
+
+    <rect x="60" y="106" width="20" height="6" rx="1" fill="#ff79c6"/>
+    <rect x="83" y="106" width="30" height="6" rx="1" fill="#8be9fd"/>
+    <rect x="116" y="106" width="25" height="6" rx="1" fill="#50fa7b"/>
+
+    <rect x="75" y="121" width="25" height="6" rx="1" fill="#f8f8f2"/>
+    <rect x="103" y="121" width="40" height="6" rx="1" fill="#ffb86c"/>
+
+    <rect x="60" y="136" width="20" height="6" rx="1" fill="#ff79c6"/>
+    <rect x="83" y="136" width="35" height="6" rx="1" fill="#8be9fd"/>
+
+    <rect x="75" y="151" width="30" height="6" rx="1" fill="#50fa7b"/>
+    <rect x="108" y="151" width="25" height="6" rx="1" fill="#f8f8f2"/>
+
+    <rect x="60" y="166" width="20" height="6" rx="1" fill="#ffb86c"/>
+    <rect x="83" y="166" width="40" height="6" rx="1" fill="#f8f8f2"/>
+
+    <rect x="60" y="181" width="15" height="6" rx="1" fill="#ff79c6"/>
+    <rect x="78" y="181" width="30" height="6" rx="1" fill="#8be9fd"/>
+    <rect x="111" y="181" width="20" height="6" rx="1" fill="#50fa7b"/>
+
+    <rect x="45" y="196" width="15" height="6" rx="1" fill="#6272a4"/>
+    <rect x="63" y="196" width="25" height="6" rx="1" fill="#f8f8f2"/>
+
+    <rect x="45" y="211" width="15" height="6" rx="1" fill="#6272a4"/>
+    <rect x="63" y="211" width="30" height="6" rx="1" fill="#f8f8f2"/>
+
+    <!-- Sidebar icons -->
+    <rect x="160" y="60" width="80" height="60" rx="6" fill="#0f1521" stroke="#1e6cf2" stroke-width="1"/>
+    <rect x="170" y="70" width="40" height="5" rx="2" fill="#1e6cf2"/>
+    <rect x="170" y="80" width="60" height="3" rx="1.5" fill="#4a576b"/>
+    <rect x="170" y="87" width="50" height="3" rx="1.5" fill="#4a576b"/>
+    <rect x="170" y="94" width="55" height="3" rx="1.5" fill="#4a576b"/>
+    <rect x="170" y="105" width="30" height="8" rx="4" fill="url(#tm-accent)"/>
+
+    <rect x="160" y="130" width="80" height="60" rx="6" fill="#0f1521" stroke="#00b4d8" stroke-width="1"/>
+    <circle cx="180" cy="150" r="8" fill="none" stroke="#50fa7b" stroke-width="2"/>
+    <path d="M 176 150 L 179 153 L 184 147" stroke="#50fa7b" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="195" y="145" width="35" height="4" rx="2" fill="#f8f8f2"/>
+    <rect x="195" y="153" width="25" height="3" rx="1.5" fill="#4a576b"/>
+    <rect x="170" y="170" width="60" height="3" rx="1.5" fill="#4a576b"/>
+    <rect x="170" y="177" width="45" height="3" rx="1.5" fill="#4a576b"/>
+
+    <!-- Right panel - API status -->
+    <rect x="255" y="60" width="130" height="170" rx="6" fill="#0f1521"/>
+
+    <!-- Method badge -->
+    <rect x="265" y="72" width="40" height="16" rx="3" fill="#28c840"/>
+    <text x="285" y="83" font-family="monospace" font-size="8" fill="#ffffff" text-anchor="middle" font-weight="bold">POST</text>
+    <rect x="310" y="75" width="70" height="10" rx="2" fill="#1e6cf2"/>
+    <text x="345" y="83" font-family="monospace" font-size="7" fill="#ffffff" text-anchor="middle">/api/auth</text>
+
+    <rect x="265" y="100" width="40" height="16" rx="3" fill="#1e6cf2"/>
+    <text x="285" y="111" font-family="monospace" font-size="8" fill="#ffffff" text-anchor="middle" font-weight="bold">GET</text>
+    <rect x="310" y="103" width="70" height="10" rx="2" fill="#4a576b"/>
+    <text x="345" y="111" font-family="monospace" font-size="7" fill="#ffffff" text-anchor="middle">/api/tasks</text>
+
+    <rect x="265" y="128" width="40" height="16" rx="3" fill="#ffbd2e"/>
+    <text x="285" y="139" font-family="monospace" font-size="8" fill="#1c2333" text-anchor="middle" font-weight="bold">PUT</text>
+    <rect x="310" y="131" width="70" height="10" rx="2" fill="#4a576b"/>
+    <text x="345" y="139" font-family="monospace" font-size="7" fill="#ffffff" text-anchor="middle">/api/tasks</text>
+
+    <rect x="265" y="156" width="40" height="16" rx="3" fill="#ff5f57"/>
+    <text x="285" y="167" font-family="monospace" font-size="8" fill="#ffffff" text-anchor="middle" font-weight="bold">DEL</text>
+    <rect x="310" y="159" width="70" height="10" rx="2" fill="#4a576b"/>
+    <text x="345" y="167" font-family="monospace" font-size="7" fill="#ffffff" text-anchor="middle">/api/users</text>
+
+    <!-- Status -->
+    <rect x="265" y="190" width="55" height="14" rx="3" fill="#28c840" opacity="0.2"/>
+    <circle cx="273" cy="197" r="3" fill="#28c840"/>
+    <text x="313" y="200" font-family="monospace" font-size="7" fill="#28c840" text-anchor="middle">200 OK</text>
+
+    <rect x="325" y="190" width="55" height="14" rx="3" fill="#1e6cf2" opacity="0.2"/>
+    <circle cx="333" cy="197" r="3" fill="#1e6cf2"/>
+    <text x="373" y="200" font-family="monospace" font-size="7" fill="#1e6cf2" text-anchor="middle">JWT</text>
+</svg>

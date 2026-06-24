@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 380" width="380" height="380" role="img" aria-label="Photo de profil Hanae El Aroussi">
+    <defs>
+        <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#1e6cf2"/>
+            <stop offset="100%" stop-color="#00b4d8"/>
+        </linearGradient>
+        <linearGradient id="hairGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#2c1f15"/>
+            <stop offset="100%" stop-color="#5c3a26"/>
+        </linearGradient>
+        <linearGradient id="skinGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="#f4d4b8"/>
+            <stop offset="100%" stop-color="#e8b894"/>
+        </linearGradient>
+        <linearGradient id="shirtGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="#ffffff"/>
+            <stop offset="100%" stop-color="#eaf1ff"/>
+        </linearGradient>
+    </defs>
+
+    <!-- Background -->
+    <rect width="380" height="380" fill="url(#bgGrad)"/>
+
+    <!-- Decorative circles -->
+    <circle cx="60" cy="60" r="40" fill="#ffffff" opacity="0.08"/>
+    <circle cx="320" cy="320" r="55" fill="#ffffff" opacity="0.08"/>
+    <circle cx="330" cy="80" r="20" fill="#ffffff" opacity="0.12"/>
+
+    <!-- Shoulders / shirt -->
+    <path d="M 50 380 Q 50 280 190 270 Q 330 280 330 380 Z" fill="url(#shirtGrad)"/>
+    <path d="M 170 290 L 190 320 L 210 290 L 210 380 L 170 380 Z" fill="#1e6cf2" opacity="0.15"/>
+
+    <!-- Neck -->
+    <rect x="170" y="225" width="40" height="50" rx="10" fill="url(#skinGrad)"/>
+
+    <!-- Face -->
+    <ellipse cx="190" cy="180" rx="70" ry="80" fill="url(#skinGrad)"/>
+
+    <!-- Hair -->
+    <path d="M 120 160 Q 120 90 190 90 Q 270 90 270 170 Q 270 145 240 130 Q 230 145 210 140 Q 200 130 190 135 Q 180 130 170 140 Q 150 145 140 130 Q 125 145 120 160 Z" fill="url(#hairGrad)"/>
+    <path d="M 130 180 Q 125 220 145 240 L 150 200 Z" fill="url(#hairGrad)"/>
+    <path d="M 250 180 Q 255 220 235 240 L 230 200 Z" fill="url(#hairGrad)"/>
+
+    <!-- Eyebrows -->
+    <path d="M 155 165 Q 165 160 175 165" stroke="#3d2817" stroke-width="3" stroke-linecap="round" fill="none"/>
+    <path d="M 205 165 Q 215 160 225 165" stroke="#3d2817" stroke-width="3" stroke-linecap="round" fill="none"/>
+
+    <!-- Eyes -->
+    <ellipse cx="167" cy="180" rx="6" ry="8" fill="#1c2333"/>
+    <ellipse cx="213" cy="180" rx="6" ry="8" fill="#1c2333"/>
+    <ellipse cx="169" cy="177" rx="2" ry="2.5" fill="#ffffff"/>
+    <ellipse cx="215" cy="177" rx="2" ry="2.5" fill="#ffffff"/>
+
+    <!-- Nose -->
+    <path d="M 190 188 Q 188 200 185 210 Q 190 215 195 210 Q 192 200 190 188" fill="#d9a580" opacity="0.5"/>
+
+    <!-- Mouth / smile -->
+    <path d="M 175 225 Q 190 235 205 225" stroke="#c0392b" stroke-width="3" stroke-linecap="round" fill="none"/>
+
+    <!-- Cheeks -->
+    <circle cx="155" cy="205" r="8" fill="#ff9eb1" opacity="0.4"/>
+    <circle cx="225" cy="205" r="8" fill="#ff9eb1" opacity="0.4"/>
+
+    <!-- Earrings -->
+    <circle cx="120" cy="190" r="3" fill="#ffd700"/>
+    <circle cx="260" cy="190" r="3" fill="#ffd700"/>
+</svg>

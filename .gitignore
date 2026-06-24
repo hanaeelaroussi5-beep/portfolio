@@ -1,0 +1,19 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Node / build artifacts (none currently used, but future-proof)
+node_modules/
+dist/
+.env
+.env.local
+
+# PDF CV placeholder (replace with real CV, then commit it)
+# assets/*.pdf

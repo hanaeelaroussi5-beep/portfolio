@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 420" width="420" height="420" role="img" aria-label="Hanae au travail">
+    <defs>
+        <linearGradient id="bg2" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#eaf1ff"/>
+            <stop offset="100%" stop-color="#f7f9fc"/>
+        </linearGradient>
+        <linearGradient id="desk" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="#4a576b"/>
+            <stop offset="100%" stop-color="#2f3a4a"/>
+        </linearGradient>
+        <linearGradient id="screen" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#1e6cf2"/>
+            <stop offset="100%" stop-color="#00b4d8"/>
+        </linearGradient>
+    </defs>
+
+    <!-- Background -->
+    <rect width="420" height="420" fill="url(#bg2)"/>
+
+    <!-- Decorative shapes -->
+    <circle cx="50" cy="50" r="40" fill="#1e6cf2" opacity="0.08"/>
+    <circle cx="380" cy="380" r="60" fill="#00b4d8" opacity="0.08"/>
+    <circle cx="370" cy="80" r="15" fill="#1e6cf2" opacity="0.15"/>
+
+    <!-- Plant -->
+    <rect x="40" y="320" width="40" height="50" rx="4" fill="#94a0b3"/>
+    <path d="M 60 320 Q 40 270 30 240 M 60 320 Q 80 280 90 250 M 60 320 Q 60 260 60 230" stroke="#27ae60" stroke-width="4" stroke-linecap="round" fill="none"/>
+    <ellipse cx="30" cy="240" rx="12" ry="18" fill="#2ecc71"/>
+    <ellipse cx="90" cy="250" rx="12" ry="18" fill="#2ecc71"/>
+    <ellipse cx="60" cy="230" rx="10" ry="15" fill="#27ae60"/>
+
+    <!-- Coffee cup -->
+    <rect x="340" y="310" width="35" height="40" rx="3" fill="#ffffff" stroke="#1e6cf2" stroke-width="2"/>
+    <rect x="345" y="315" width="25" height="6" fill="#6c4a2e"/>
+    <path d="M 375 320 Q 390 320 390 330 Q 390 340 375 340" stroke="#1e6cf2" stroke-width="2" fill="none"/>
+
+    <!-- Desk -->
+    <rect x="0" y="360" width="420" height="60" fill="url(#desk)"/>
+
+    <!-- Monitor -->
+    <rect x="80" y="100" width="260" height="180" rx="8" fill="#1c2333"/>
+    <rect x="90" y="110" width="240" height="160" rx="4" fill="url(#screen)"/>
+
+    <!-- Code on screen -->
+    <rect x="105" y="125" width="50" height="6" rx="2" fill="#ffffff" opacity="0.85"/>
+    <rect x="160" y="125" width="80" height="6" rx="2" fill="#ffffff" opacity="0.5"/>
+    <rect x="120" y="140" width="40" height="6" rx="2" fill="#ffffff" opacity="0.6"/>
+    <rect x="165" y="140" width="90" height="6" rx="2" fill="#ffffff" opacity="0.85"/>
+    <rect x="120" y="155" width="70" height="6" rx="2" fill="#ffffff" opacity="0.5"/>
+    <rect x="120" y="170" width="55" height="6" rx="2" fill="#ffffff" opacity="0.85"/>
+    <rect x="180" y="170" width="60" height="6" rx="2" fill="#ffffff" opacity="0.5"/>
+    <rect x="120" y="185" width="100" height="6" rx="2" fill="#ffffff" opacity="0.85"/>
+    <rect x="120" y="200" width="40" height="6" rx="2" fill="#ffffff" opacity="0.6"/>
+    <rect x="165" y="200" width="85" height="6" rx="2" fill="#ffffff" opacity="0.5"/>
+    <rect x="120" y="215" width="75" height="6" rx="2" fill="#ffffff" opacity="0.85"/>
+    <rect x="200" y="215" width="45" height="6" rx="2" fill="#ffffff" opacity="0.5"/>
+    <rect x="120" y="230" width="60" height="6" rx="2" fill="#ffffff" opacity="0.6"/>
+    <rect x="185" y="230" width="80" height="6" rx="2" fill="#ffffff" opacity="0.85"/>
+    <rect x="120" y="245" width="90" height="6" rx="2" fill="#ffffff" opacity="0.5"/>
+
+    <!-- Monitor stand -->
+    <rect x="200" y="280" width="20" height="40" fill="#1c2333"/>
+    <rect x="170" y="320" width="80" height="8" rx="4" fill="#1c2333"/>
+
+    <!-- Keyboard -->
+    <rect x="120" y="340" width="180" height="20" rx="3" fill="#ffffff" stroke="#c8d0db" stroke-width="1"/>
+    <rect x="130" y="346" width="160" height="3" fill="#c8d0db"/>
+    <rect x="130" y="351" width="160" height="3" fill="#c8d0db"/>
+    <rect x="130" y="356" width="160" height="2" fill="#c8d0db"/>
+
+    <!-- Mouse -->
+    <ellipse cx="325" cy="350" rx="15" ry="10" fill="#ffffff" stroke="#c8d0db" stroke-width="1"/>
+
+    <!-- Floating tech icons -->
+    <g opacity="0.95">
+        <circle cx="360" cy="120" r="22" fill="#ffffff" stroke="#1e6cf2" stroke-width="2"/>
+        <text x="360" y="128" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#1e6cf2" text-anchor="middle">{ }</text>
+    </g>
+    <g opacity="0.95">
+        <circle cx="60" cy="160" r="20" fill="#ffffff" stroke="#e34c26" stroke-width="2"/>
+        <text x="60" y="168" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#e34c26" text-anchor="middle">&lt;/&gt;</text>
+    </g>
+    <g opacity="0.95">
+        <circle cx="380" cy="240" r="18" fill="#ffffff" stroke="#007396" stroke-width="2"/>
+        <text x="380" y="247" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#007396" text-anchor="middle">JS</text>
+    </g>
+</svg>

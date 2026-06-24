@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" width="400" height="250" role="img" aria-label="Aperçu HealthApp">
+    <defs>
+        <linearGradient id="ha-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#1e6cf2"/>
+            <stop offset="100%" stop-color="#00b4d8"/>
+        </linearGradient>
+        <linearGradient id="ha-card" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="#ffffff"/>
+            <stop offset="100%" stop-color="#f7f9fc"/>
+        </linearGradient>
+    </defs>
+
+    <rect width="400" height="250" fill="url(#ha-bg)"/>
+
+    <!-- Browser-like frame -->
+    <rect x="20" y="20" width="360" height="210" rx="10" fill="url(#ha-card)"/>
+
+    <!-- Top bar -->
+    <rect x="20" y="20" width="360" height="28" rx="10" fill="#eef2f7"/>
+    <rect x="20" y="40" width="360" height="8" fill="#eef2f7"/>
+    <circle cx="35" cy="34" r="4" fill="#ff5f57"/>
+    <circle cx="50" cy="34" r="4" fill="#ffbd2e"/>
+    <circle cx="65" cy="34" r="4" fill="#28c840"/>
+    <rect x="80" y="29" width="120" height="10" rx="5" fill="#ffffff"/>
+
+    <!-- Header bar -->
+    <rect x="30" y="60" width="120" height="14" rx="3" fill="#1e6cf2"/>
+    <rect x="280" y="60" width="90" height="14" rx="7" fill="#1e6cf2"/>
+    <text x="325" y="71" font-family="Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="bold">Connexion</text>
+
+    <!-- Title -->
+    <rect x="30" y="90" width="180" height="12" rx="2" fill="#1c2333"/>
+    <rect x="30" y="108" width="240" height="6" rx="2" fill="#94a0b3"/>
+    <rect x="30" y="118" width="200" height="6" rx="2" fill="#94a0b3"/>
+
+    <!-- Search box -->
+    <rect x="30" y="138" width="260" height="24" rx="12" fill="#f7f9fc" stroke="#e1e6ee" stroke-width="1"/>
+    <circle cx="45" cy="150" r="5" fill="none" stroke="#94a0b3" stroke-width="1.5"/>
+    <line x1="49" y1="154" x2="53" y2="158" stroke="#94a0b3" stroke-width="1.5" stroke-linecap="round"/>
+    <rect x="60" y="147" width="80" height="6" rx="2" fill="#c8d0db"/>
+
+    <!-- Filter -->
+    <rect x="300" y="138" width="70" height="24" rx="12" fill="#1e6cf2"/>
+    <text x="335" y="153" font-family="Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle" font-weight="bold">Filtrer</text>
+
+    <!-- Doctor cards -->
+    <g>
+        <rect x="30" y="175" width="105" height="40" rx="6" fill="#f7f9fc" stroke="#e1e6ee" stroke-width="1"/>
+        <circle cx="48" cy="195" r="10" fill="#1e6cf2" opacity="0.2"/>
+        <rect x="65" y="185" width="55" height="5" rx="2" fill="#1c2333"/>
+        <rect x="65" y="194" width="40" height="4" rx="2" fill="#94a0b3"/>
+        <rect x="65" y="201" width="30" height="4" rx="2" fill="#94a0b3"/>
+    </g>
+    <g>
+        <rect x="145" y="175" width="105" height="40" rx="6" fill="#f7f9fc" stroke="#e1e6ee" stroke-width="1"/>
+        <circle cx="163" cy="195" r="10" fill="#00b4d8" opacity="0.2"/>
+        <rect x="180" y="185" width="55" height="5" rx="2" fill="#1c2333"/>
+        <rect x="180" y="194" width="40" height="4" rx="2" fill="#94a0b3"/>
+        <rect x="180" y="201" width="30" height="4" rx="2" fill="#94a0b3"/>
+    </g>
+    <g>
+        <rect x="260" y="175" width="110" height="40" rx="6" fill="#f7f9fc" stroke="#e1e6ee" stroke-width="1"/>
+        <circle cx="278" cy="195" r="10" fill="#1e6cf2" opacity="0.2"/>
+        <rect x="295" y="185" width="55" height="5" rx="2" fill="#1c2333"/>
+        <rect x="295" y="194" width="40" height="4" rx="2" fill="#94a0b3"/>
+        <rect x="295" y="201" width="30" height="4" rx="2" fill="#94a0b3"/>
+    </g>
+
+    <!-- Medical cross decoration -->
+    <g transform="translate(345,100)" opacity="0.15">
+        <rect x="-3" y="-10" width="6" height="20" fill="#ffffff"/>
+        <rect x="-10" y="-3" width="20" height="6" fill="#ffffff"/>
+    </g>
+</svg>
